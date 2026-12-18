@@ -2,17 +2,31 @@
 <html lang="pl">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Strona główna</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
+    <header>
+        <h1>Przeprawa promowa "Wydra"</h1>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="index.html">Strona główna</a></li>
+            <li><a href="regulamin.html">Regulamin</a></li>
+            <li><a href="godziny.html">Godziny kursów</a></li>
+            <li><a href="cennik.html">Cennik</a></li>
+            <li><a href="formularz.html">Rezerwacja dla grup</a></li>
+        </ul>
+    </nav>
+
     <main>
-        <header><h1>Przeprawa promowa "Wydra"</h1></header> 
+    
         <div>
             <p>Przeprawa promowa „Wydra” łączy Brzeg Górny z Kępą Łąkową przez rzekę Mętną. Prom jest ręczny, ciągnięty po linie rozpiętej nad wodą, i płynie się nim około 6 minut. Mieści 12 osób i 2 rowery. Samochodów nie wozimy, motocykli też nie.
             </p>
             <p>Pływamy od 1 maja do 30 września. Przy wysokiej wodzie prom stoi, a stan rzeki każdy może sam sprawdzić w <a href="https://hydro.imgw.pl/">serwisie hydrologicznym IMGW</a></p>
-            <img src="prom_rysunek_probowalem.png" width="600" height="400" alt="Rysunek poglądowy promu">
+            <img src="img/prom_rysunek_probowalem.png" width="600" height="400" alt="Rysunek poglądowy promu">
         </div>
 
         <section>
@@ -54,8 +68,25 @@
                 </dl>
         </section>
 
-        <a href="regulamin.html">Regulamin</a>
+        <section>
 
-    </main>  
+            <h2>Komunikaty</h2>
+
+            <article>
+                <h3><time datetime="2027-04-15">15 kwietnia 2027</time></h3>
+                <p>Wymieniamy linę prowadzącą, sezon zacznie się zgodnie z planem</p>
+            </article>
+
+            <article>
+                <h3><time datetime="2027-04-28">28 kwietnia 2027</time></h3>
+                <p>Przy kładce w Kępie Łąkowej stanął nowy, szerszy trap, rowery wprowadza się teraz bez zdejmowania sakw</p>
+            </article>
+
+        </section>
+
+        
+
+    </main> 
+    <footer><address>Kontakt: Józef Wydra, Brzeg Górny 7 <a href="mailto:przeprawa.wydra@example.com">przeprawa.wydra@example.com</a></address></footer>
 </body>
 </html>

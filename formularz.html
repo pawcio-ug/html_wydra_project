@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <title>Formularz rezerwacji</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Przeprawa promowa "Wydra"</h1>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="index.html">Strona główna</a></li>
+            <li><a href="regulamin.html">Regulamin</a></li>
+            <li><a href="godziny.html">Godziny kursów</a></li>
+            <li><a href="cennik.html">Cennik</a></li>
+            <li><a href="formularz.html">Rezerwacja dla grup</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        
+        <section>
+
+            <h2>Rezerwacja dla grup</h2>
+
+            <form>
+                <label for="nazwa">Nazwa grupy:</label>
+
+                <input type="text" id="nazwa" name="nazwa" required>
+
+                <br>
+
+                <label for="liczba">Liczba osób:</label>
+
+                <input type="number" id="liczba" name="liczba" min="5" max="45" required>
+
+                <br>
+
+                <label for="data">Data rezerwacji:</label>
+
+                <input type="date" id="data" name="data" min="2027-05-01" max="2027-09-30" required>
+
+                <br>
+
+                <fieldset>
+                    <legend>Brzeg:</legend>
+
+                    <input type="radio" id="brzeg1" name="brzeg" value="Brzeg Górny" required>
+                    <label for="brzeg1">Brzeg Górny</label>
+
+                    <input type="radio" id="brzeg2" name="brzeg" value="Kępa Łąkowa">
+                    <label for="brzeg2">Kępa Łąkowa</label>
+                </fieldset>
+
+                <br>
+
+                <label for="rowery">liczba rowerów:</label>
+
+                <input type="number" id="rowery" name="rowery" min="0" max="10">
+                
+                <br>
+
+                <label for="email">Email:</label>
+
+                <input type="email" id="email" name="email" required>
+
+                <br>
+
+                <label for="numerkarnetu">Numer karnetu:</label>
+
+                <input type="text" id="numerkarnetu" name="numerkarnetu" pattern="WY-[0-9]{4}" title="Dowolne cztery cyfr, np. WY-1234" Placeholder="Np.WY-1234">
+
+                <br>
+
+                <input type="submit" value="Wyślij">
+
+            </form>
+
+        </section>
+
+    </main>
+
+    <footer><address>Kontakt: Józef Wydra, Brzeg Górny 7 <a href="mailto:przeprawa.wydra@example.com">przeprawa.wydra@example.com</a></address></footer>
+    
+</body>
+</html>
