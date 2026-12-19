@@ -6,8 +6,21 @@ html {
     width: 100%;
 }
 
+ body {
+      display: flex; 
+      flex-direction: column; 
+      min-height: 100vh; 
+      margin: 0; 
+      gap : 1rem; 
+}
 
-header, nav , footer {
+main {
+    flex: 1; 
+}
+
+
+
+footer {
     background-color: #1f3a5f;
     color: white;
 }
@@ -43,6 +56,86 @@ main {
     max-width: 48rem;
     margin: 0 auto;
 }
+main#glowna {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    grid-template-areas:
+        "main main"
+        "przeprawa komunikaty"
+        "bezpieczenstwo slowniczek" 
+        "drugastrona drugastrona";
+    gap: 2rem;
+}
+
+main > div {
+    grid-area: main;
+}
+
+#jak-sie-przeprawic{
+    grid-area: przeprawa;
+}
+
+#bezpieczenstwo {
+    grid-area: bezpieczenstwo;
+}
+
+#slowniczek {
+    grid-area: slowniczek;
+}
+
+#komunikaty {
+    grid-area: komunikaty;
+}
+
+#drugastrona {
+    grid-area: drugastrona;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-areas:
+        "kpierwsza kdruga ktrzecia"
+        "kczwarta kpiata kszosta";
+    gap: 1rem;
+    grid-auto-rows: 1fr;
+}
+
+#kpierwsza {
+    grid-area: kpierwsza;
+}
+
+#kdruga {
+    grid-area: kdruga;
+}
+
+#ktrzecia {
+    grid-area: ktrzecia;
+}
+
+#kczwarta {
+    grid-area: kczwarta;
+}
+
+#kpiata {
+    grid-area: kpiata;
+}
+
+#kszosta {
+    grid-area: kszosta;
+}
+
+#drugastrona  section {
+    display: flex; 
+    flex-direction: column; 
+    background-color: white;
+    border: 1px solid #1f3a5f;
+    padding: 1rem;
+}
+
+.odleglosc {
+    order: 1;
+    margin-top: auto;
+}
+
+
 
 article {
   border-left: 4px solid #c2410c;
@@ -66,24 +159,64 @@ form fieldset {
     width: 100%;
 }
 
-form input {
+#brzegi {
+    display: flex;
+    gap: 2rem;
+}
+
+form input:not([type="submit"]) {
     width: 100%;
     border: 2px solid #1f5f8b;
     padding: 0.5rem;
 }
 
+
 form input[type="submit"] {
     border: 2px solid #c2410c;
     background-color: #c2410c;
     color: white;
+    display: block;
+    margin-left: auto;
+    margin-top: 1rem;
 }
 
 
 form input[type="radio"] {
     width: auto;
+    padding: 2rem;
 }
 
 form label[for="brzeg1"],
 form label[for="brzeg2"] {
     display: inline;
 }
+
+
+ .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #1f3a5f;
+    color: white;
+}
+
+.container h1 {
+    font-family: Georgia, serif;
+    font-size: 24px;
+    margin: 0;
+}
+
+.container nav ul {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1.5rem;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.container nav a {
+    color: white;
+    text-decoration: none;
+} 
+

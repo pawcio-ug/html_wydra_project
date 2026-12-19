@@ -6,20 +6,21 @@
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <header>
-        <h1>Przeprawa promowa "Wydra"</h1>
-    </header>
+    <div class="container">
+        <header>
+            <h1>Przeprawa promowa "Wydra"</h1>
+        </header>
 
-    <nav>
-        <ul>
-            <li><a href="index.html">Strona główna</a></li>
-            <li><a href="regulamin.html">Regulamin</a></li>
-            <li><a href="godziny.html">Godziny kursów</a></li>
-            <li><a href="cennik.html">Cennik</a></li>
-            <li><a href="formularz.html">Rezerwacja dla grup</a></li>
-        </ul>
-    </nav>
-
+        <nav>
+            <ul>
+                <li><a href="index.html">Strona główna</a></li>
+                <li><a href="regulamin.html">Regulamin</a></li>
+                <li><a href="godziny.html">Godziny kursów</a></li>
+                <li><a href="cennik.html">Cennik</a></li>
+                <li><a href="formularz.html">Rezerwacja dla grup</a></li>
+            </ul>
+        </nav>
+    </div>
     <main>
         
         <section>
@@ -47,12 +48,13 @@
 
                 <fieldset>
                     <legend>Brzeg:</legend>
+                    <div id="brzegi">
+                    
+                    <label for="brzeg1"><input type="radio" id="brzeg1" name="brzeg" value="Brzeg Górny" required>Brzeg Górny</label>
 
-                    <input type="radio" id="brzeg1" name="brzeg" value="Brzeg Górny" required>
-                    <label for="brzeg1">Brzeg Górny</label>
-
-                    <input type="radio" id="brzeg2" name="brzeg" value="Kępa Łąkowa">
-                    <label for="brzeg2">Kępa Łąkowa</label>
+                    
+                    <label for="brzeg2"><input type="radio" id="brzeg2" name="brzeg" value="Kępa Łąkowa">Kępa Łąkowa</label>
+                    </div>
                 </fieldset>
 
                 <br>
